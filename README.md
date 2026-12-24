@@ -77,6 +77,25 @@ python step3_final_test.py
 - `battery_model.py` holds the model itself.
 - `prepare_data.py` shows how `battery_data.npz` was made. You don't need to run it.
 
+## MATLAB version
+
+The `matlab` folder has the same model written in MATLAB. It loads the values from `parameters.json`, so nothing is fitted again. It needs MATLAB R2019a or newer and no toolboxes.
+
+Download the whole project, open `matlab/run_us06_test.m` and click Run. I ran it in MATLAB Online (R2026b) and got the same errors as Python on the US06 drive:
+
+| | Python | MATLAB |
+|---|---|---|
+| Voltage error (RMS) | 17.62 mV | 17.62 mV |
+| Temperature error (RMS) | 0.391 °C | 0.391 °C |
+
+![Predicted and measured voltage and temperature in MATLAB](matlab/us06_matlab.png)
+
+This shows that both versions do the same calculation. It doesn't make the model more accurate.
+
+- `cell_model.m` holds the model.
+- `run_us06_test.m` runs the US06 test, prints the errors and draws the plot.
+- `us06_test.csv` is the US06 test, and `export_us06.py` shows how it was made. The data credit and license are in `matlab/DATA_LICENSE.txt`.
+
 ## Limits
 
 - All the data comes from one cell (Panasonic NCR18650PF, 2.9 Ah). Other cells will have other numbers, and many forklifts use LFP cells, which behave differently.
