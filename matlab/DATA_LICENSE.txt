@@ -1,0 +1,14 @@
+The file us06_test.csv is made from this public dataset:
+
+  Kollmeyer, Phillip (2018), "Panasonic 18650PF Li-ion Battery Data",
+  Mendeley Data, V1, doi: 10.17632/wykht8y7tg.1
+  https://data.mendeley.com/datasets/wykht8y7tg/1
+
+The dataset is licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Changes made: only the US06 test at 25 degC was kept, the signals were averaged
+over each second, discharge current was made positive, and the result was saved
+as a CSV file. See export_us06.py and ../prepare_data.py.
+
+Dr. Kollmeyer has not reviewed or endorsed this project.
